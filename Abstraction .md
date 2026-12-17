@@ -60,6 +60,3 @@ To create an **abstract class** named `Shape` with an **abstract method** `calcu
 
 ## ✅ Result
 Thus, the Python program to create an abstract class Shape and implement its abstract method calculate_area() in Rectangle and Circle subclasses was executed successfully.
-
-
-## Result
